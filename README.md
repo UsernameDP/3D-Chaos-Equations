@@ -22,8 +22,11 @@ Click any image to watch the simulation on YouTube.
 ## Halvorsen Attractor
 [![Halvorsen Attractor](https://img.youtube.com/vi/HxClBAK4iBE/0.jpg)](https://www.youtube.com/watch?v=HxClBAK4iBE)
 
-## 3D Movement Demo
-[![3D Movement](https://www.youtube.com/watch?v=OyEufQWM0og)
+---
+
+## 3D Movement
+
+[![3D Movement](https://img.youtube.com/vi/OyEufQWM0og/0.jpg)](https://www.youtube.com/watch?v=OyEufQWM0og)
 
 
 # Build & Compile
