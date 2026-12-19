@@ -1,6 +1,6 @@
 #version 460 core
 layout (points) in;
-layout (line_strip, max_vertices = 250) out;
+layout (line_strip, max_vertices = 128) out;
 
 struct Particle {
 	vec4 pos;

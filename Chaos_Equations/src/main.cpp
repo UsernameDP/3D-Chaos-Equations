@@ -25,7 +25,7 @@ public:
 
 int main()
 {
-    GLCore::WindowProps props = GLCore::WindowProps("Chaos Equations");
+    GLCore::WindowProps props = GLCore::WindowProps("Chaos Equations", 1920, 1080);
     props.disableVsync();
     std::unique_ptr<GLCore::Application> app = std::make_unique<ChaosEquationsApplication>(props);
     app->init();
